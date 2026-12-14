@@ -269,6 +269,7 @@ footer .soc a{width:36px;height:36px;border-radius:999px;border:1px solid var(--
 .qf{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .qf label{display:flex;flex-direction:column;gap:6px;font-size:.85rem;color:var(--night-muted)}
 .qf .full{grid-column:1/-1}
+.qf .sms-ok{flex-direction:row;align-items:flex-start;gap:10px;line-height:1.45}.qf .sms-ok input{width:18px;height:18px;margin-top:2px;padding:0;flex:none;accent-color:var(--sun)}.qf .sms-ok a{color:inherit;text-decoration:underline}
 .qf input,.qf select,.qf textarea{font:inherit;font-size:.97rem;color:#fff;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:12px 14px;width:100%}
 .qf select option{color:#1B2130}
 .qf textarea{min-height:96px;resize:vertical}
@@ -684,6 +685,7 @@ footer .fnav a{color:var(--muted)}footer .fnav a:hover{color:var(--ink)}
           <label>How many people?<select id="q-size" name="size"><option>1 agent</option><option>2 to 5</option><option>6 to 10</option><option>10+</option><option>Not sure yet</option></select></label>
           <label>Hours needed<select id="q-hours" name="hours"><option>US business hours</option><option>Nights / after hours</option><option>24/7</option><option>Weekends</option></select></label>
           <label class="full">Anything else?<textarea id="q-msg" name="message" placeholder="Tools you use, volumes, start date"></textarea></label>
+          <label class="full sms-ok"><input type="checkbox" id="q-sms" name="sms_consent" value="yes"> <span>Optional: I agree to receive text messages from Lumisha LLC about my enquiry, quotes and the services I use. Message frequency varies. Message and data rates may apply. Reply HELP for help and STOP to opt out at any time. Consent is not a condition of purchase. See our <a href="privacy.html#sms">privacy policy</a> and <a href="sms-terms.html">text message terms</a>.</span></label>
           <div class="acts">
             <button class="btn wa-btn" type="submit" data-via="wa">Send on WhatsApp</button>
             <button class="btn em-btn" type="submit" data-via="em">Send by email</button>
@@ -734,7 +736,7 @@ footer .fnav a{color:var(--muted)}footer .fnav a:hover{color:var(--ink)}
 <footer>
   <div class="wrap">
     <span>© <span id="yr">2026</span> Lumisha India Private Limited and Lumisha LLC. Lets work.</span>
-    <nav class="fnav" aria-label="Footer"><a href="#services">Services</a><a href="#logistics">Logistics</a><a href="#ecommerce">E-commerce</a><a href="careers.html">Careers</a><a href="#quote">Get a quote</a><a href="#contact">Contact</a><a href="privacy.html">Privacy</a></nav>
+    <nav class="fnav" aria-label="Footer"><a href="#services">Services</a><a href="#logistics">Logistics</a><a href="#ecommerce">E-commerce</a><a href="careers.html">Careers</a><a href="#quote">Get a quote</a><a href="#contact">Contact</a><a href="privacy.html">Privacy</a><a href="sms-terms.html">Text terms</a></nav>
     <div class="soc"><a href="https://wa.me/919674224115?text=Hi%20Lumisha%2C%20I%20found%20you%20on%20lumisha.in%20and%20would%20like%20to%20talk." target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3z"/></svg></a><a href="https://www.linkedin.com/company/lumisha-india-private-limited" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.5h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6v5.5h-4v-4.9c0-1.2 0-2.7-1.6-2.7s-1.9 1.3-1.9 2.6v5H10z"/></svg></a><a href="https://www.instagram.com/lumisha_llc/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61595215152286" target="_blank" rel="noopener" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3.2h-3V8.3c0-.9.3-1.6 1.6-1.6h1.6V3.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.4H7.6v3.2h2.7V21z"/></svg></a><a href="https://x.com/LumishaLLC" target="_blank" rel="noopener" aria-label="X"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg></a><a href="mailto:info@lumisha.in" aria-label="Email"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a></div>
   </div>
 </footer>
@@ -815,6 +817,8 @@ footer .fnav a{color:var(--muted)}footer .fnav a:hover{color:var(--ink)}
       if(g("q-contact")) lines.push("Contact: "+g("q-contact"));
       lines.push("Service: "+g("q-svc"),"Team size: "+g("q-size"),"Hours: "+g("q-hours"));
       if(g("q-msg")) lines.push("","Details: "+g("q-msg"));
+      var sms=document.getElementById("q-sms");
+      lines.push("","Text messages: "+(sms&&sms.checked ? "Yes. I agree to receive text messages from Lumisha LLC about my enquiry, quotes and the services I use. Message frequency varies. Message and data rates may apply. Reply HELP for help and STOP to opt out at any time." : "No, please do not text me."));
       var text=lines.join("\n");
       var url= via==="em" ? "mailto:info@lumisha.in?subject="+encodeURIComponent("Quote request from "+g("q-name"))+"&body="+encodeURIComponent(text) : "https://wa.me/919674224115?text="+encodeURIComponent(text);
       note.textContent = via==="em" ? "Opening your email app. If nothing opens, email us at info@lumisha.in." : "Opening WhatsApp. If nothing opens, message +91 96742 24115.";
